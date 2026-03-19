@@ -1,0 +1,32 @@
+
+<div class="container mt-5">
+  <h2>Películas</h2>
+
+  <button class="btn btn-primary mb-3" (click)="nuevo()">
+    Nueva Película
+  </button>
+
+  <table class="table table-bordered">
+    <thead>
+      <tr>
+        <th>Título</th>
+        <th>Género</th>
+        <th>Duración</th>
+        <th>Acciones</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let p of peliculas">
+        <td>{{ p.titulo }}</td>
+        <td>{{ p.genero }}</td>
+        <td>{{ p.duracion }} min</td>
+        <td>
+          <button class="btn btn-warning btn-sm"
+                  (click)="editar(p.id)">
+            Editar
+          </button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>

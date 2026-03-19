@@ -1,0 +1,44 @@
+<div class="container mt-5">
+
+  <h2>{{ id ? 'Editar Sala' : 'Nueva Sala' }}</h2>
+
+  <form (ngSubmit)="guardar()">
+
+    <div class="mb-3">
+      <label>Nombre</label>
+      <input type="text"
+             class="form-control"
+             [(ngModel)]="sala.nombre"
+             name="nombre"
+             required>
+    </div>
+
+    <div class="mb-3">
+      <label>Capacidad</label>
+      <input type="number"
+             class="form-control"
+             [(ngModel)]="sala.capacidad"
+             name="capacidad"
+             required>
+    </div>
+
+    <div class="form-check mb-3">
+
+      <input class="form-check-input"
+             type="checkbox"
+             [(ngModel)]="sala.disponible"
+             name="disponible">
+
+      <label class="form-check-label">
+        Disponible
+      </label>
+
+    </div>
+
+    <button class="btn btn-success">
+      Guardar
+    </button>
+
+  </form>
+
+</div>

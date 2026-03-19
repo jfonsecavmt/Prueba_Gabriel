@@ -1,0 +1,485 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{59369563-E7D3-47E0-9F49-49DB57EE4BEA}|APIPrueba\\APIPrueba.csproj|c:\\users\\user\\documents\\gabo\\prueba\\backendprueba\\apiprueba\\controllers\\salacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59369563-E7D3-47E0-9F49-49DB57EE4BEA}|APIPrueba\\APIPrueba.csproj|solutionrelative:apiprueba\\controllers\\salacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59369563-E7D3-47E0-9F49-49DB57EE4BEA}|APIPrueba\\APIPrueba.csproj|c:\\users\\user\\documents\\gabo\\prueba\\backendprueba\\apiprueba\\controllers\\peliculacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59369563-E7D3-47E0-9F49-49DB57EE4BEA}|APIPrueba\\APIPrueba.csproj|solutionrelative:apiprueba\\controllers\\peliculacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59369563-E7D3-47E0-9F49-49DB57EE4BEA}|APIPrueba\\APIPrueba.csproj|c:\\users\\user\\documents\\gabo\\prueba\\backendprueba\\apiprueba\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59369563-E7D3-47E0-9F49-49DB57EE4BEA}|APIPrueba\\APIPrueba.csproj|solutionrelative:apiprueba\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59369563-E7D3-47E0-9F49-49DB57EE4BEA}|APIPrueba\\APIPrueba.csproj|c:\\users\\user\\documents\\gabo\\prueba\\backendprueba\\apiprueba\\controllers\\response.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59369563-E7D3-47E0-9F49-49DB57EE4BEA}|APIPrueba\\APIPrueba.csproj|solutionrelative:apiprueba\\controllers\\response.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56214E33-6276-4143-BA49-90FF807598CE}|BLL\\Servicios.csproj|c:\\users\\user\\documents\\gabo\\prueba\\backendprueba\\bll\\salaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56214E33-6276-4143-BA49-90FF807598CE}|BLL\\Servicios.csproj|solutionrelative:bll\\salaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56214E33-6276-4143-BA49-90FF807598CE}|BLL\\Servicios.csproj|c:\\users\\user\\documents\\gabo\\prueba\\backendprueba\\bll\\mapper\\automapperprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56214E33-6276-4143-BA49-90FF807598CE}|BLL\\Servicios.csproj|solutionrelative:bll\\mapper\\automapperprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56214E33-6276-4143-BA49-90FF807598CE}|BLL\\Servicios.csproj|c:\\users\\user\\documents\\gabo\\prueba\\backendprueba\\bll\\peliculasalaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56214E33-6276-4143-BA49-90FF807598CE}|BLL\\Servicios.csproj|solutionrelative:bll\\peliculasalaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56214E33-6276-4143-BA49-90FF807598CE}|BLL\\Servicios.csproj|c:\\users\\user\\documents\\gabo\\prueba\\backendprueba\\bll\\peliculaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56214E33-6276-4143-BA49-90FF807598CE}|BLL\\Servicios.csproj|solutionrelative:bll\\peliculaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56214E33-6276-4143-BA49-90FF807598CE}|BLL\\Servicios.csproj|c:\\users\\user\\documents\\gabo\\prueba\\backendprueba\\bll\\servicios.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{56214E33-6276-4143-BA49-90FF807598CE}|BLL\\Servicios.csproj|solutionrelative:bll\\servicios.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04734279-31DD-45E8-AA3A-27952D3C968A}|Repositorio\\Repositorio.csproj|c:\\users\\user\\documents\\gabo\\prueba\\backendprueba\\repositorio\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04734279-31DD-45E8-AA3A-27952D3C968A}|Repositorio\\Repositorio.csproj|solutionrelative:repositorio\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59369563-E7D3-47E0-9F49-49DB57EE4BEA}|APIPrueba\\APIPrueba.csproj|c:\\users\\user\\documents\\gabo\\prueba\\backendprueba\\apiprueba\\apiprueba.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{59369563-E7D3-47E0-9F49-49DB57EE4BEA}|APIPrueba\\APIPrueba.csproj|solutionrelative:apiprueba\\apiprueba.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56214E33-6276-4143-BA49-90FF807598CE}|BLL\\Servicios.csproj|c:\\users\\user\\documents\\gabo\\prueba\\backendprueba\\bll\\contrato\\isalaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56214E33-6276-4143-BA49-90FF807598CE}|BLL\\Servicios.csproj|solutionrelative:bll\\contrato\\isalaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56214E33-6276-4143-BA49-90FF807598CE}|BLL\\Servicios.csproj|c:\\users\\user\\documents\\gabo\\prueba\\backendprueba\\bll\\contrato\\ipeliculaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56214E33-6276-4143-BA49-90FF807598CE}|BLL\\Servicios.csproj|solutionrelative:bll\\contrato\\ipeliculaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56214E33-6276-4143-BA49-90FF807598CE}|BLL\\Servicios.csproj|c:\\users\\user\\documents\\gabo\\prueba\\backendprueba\\bll\\contrato\\ipeliculasalaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56214E33-6276-4143-BA49-90FF807598CE}|BLL\\Servicios.csproj|solutionrelative:bll\\contrato\\ipeliculasalaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94563719-E04C-4F9E-A9C7-4C3D918A73B8}|Modelos\\Modelos.csproj|c:\\users\\user\\documents\\gabo\\prueba\\backendprueba\\modelos\\dtos\\peliculadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94563719-E04C-4F9E-A9C7-4C3D918A73B8}|Modelos\\Modelos.csproj|solutionrelative:modelos\\dtos\\peliculadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94563719-E04C-4F9E-A9C7-4C3D918A73B8}|Modelos\\Modelos.csproj|c:\\users\\user\\documents\\gabo\\prueba\\backendprueba\\modelos\\modelos\\pelicula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94563719-E04C-4F9E-A9C7-4C3D918A73B8}|Modelos\\Modelos.csproj|solutionrelative:modelos\\modelos\\pelicula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94563719-E04C-4F9E-A9C7-4C3D918A73B8}|Modelos\\Modelos.csproj|c:\\users\\user\\documents\\gabo\\prueba\\backendprueba\\modelos\\dtos\\peliculasaladto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94563719-E04C-4F9E-A9C7-4C3D918A73B8}|Modelos\\Modelos.csproj|solutionrelative:modelos\\dtos\\peliculasaladto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94563719-E04C-4F9E-A9C7-4C3D918A73B8}|Modelos\\Modelos.csproj|c:\\users\\user\\documents\\gabo\\prueba\\backendprueba\\modelos\\modelos\\peliculasala.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94563719-E04C-4F9E-A9C7-4C3D918A73B8}|Modelos\\Modelos.csproj|solutionrelative:modelos\\modelos\\peliculasala.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04734279-31DD-45E8-AA3A-27952D3C968A}|Repositorio\\Repositorio.csproj|c:\\users\\user\\documents\\gabo\\prueba\\backendprueba\\repositorio\\contrato\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04734279-31DD-45E8-AA3A-27952D3C968A}|Repositorio\\Repositorio.csproj|solutionrelative:repositorio\\contrato\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04734279-31DD-45E8-AA3A-27952D3C968A}|Repositorio\\Repositorio.csproj|c:\\users\\user\\documents\\gabo\\prueba\\backendprueba\\repositorio\\repositorio.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{04734279-31DD-45E8-AA3A-27952D3C968A}|Repositorio\\Repositorio.csproj|solutionrelative:repositorio\\repositorio.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94563719-E04C-4F9E-A9C7-4C3D918A73B8}|Modelos\\Modelos.csproj|c:\\users\\user\\documents\\gabo\\prueba\\backendprueba\\modelos\\dtos\\salacinedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94563719-E04C-4F9E-A9C7-4C3D918A73B8}|Modelos\\Modelos.csproj|solutionrelative:modelos\\dtos\\salacinedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04734279-31DD-45E8-AA3A-27952D3C968A}|Repositorio\\Repositorio.csproj|c:\\users\\user\\documents\\gabo\\prueba\\backendprueba\\repositorio\\dbcontext\\pruebacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04734279-31DD-45E8-AA3A-27952D3C968A}|Repositorio\\Repositorio.csproj|solutionrelative:repositorio\\dbcontext\\pruebacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04734279-31DD-45E8-AA3A-27952D3C968A}|Repositorio\\Repositorio.csproj|c:\\users\\user\\documents\\gabo\\prueba\\backendprueba\\repositorio\\migrations\\pruebacontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04734279-31DD-45E8-AA3A-27952D3C968A}|Repositorio\\Repositorio.csproj|solutionrelative:repositorio\\migrations\\pruebacontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04734279-31DD-45E8-AA3A-27952D3C968A}|Repositorio\\Repositorio.csproj|c:\\users\\user\\documents\\gabo\\prueba\\backendprueba\\repositorio\\migrations\\20260224173239_pruebaviamatica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04734279-31DD-45E8-AA3A-27952D3C968A}|Repositorio\\Repositorio.csproj|solutionrelative:repositorio\\migrations\\20260224173239_pruebaviamatica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59369563-E7D3-47E0-9F49-49DB57EE4BEA}|APIPrueba\\APIPrueba.csproj|c:\\users\\user\\documents\\gabo\\prueba\\backendprueba\\apiprueba\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{59369563-E7D3-47E0-9F49-49DB57EE4BEA}|APIPrueba\\APIPrueba.csproj|solutionrelative:apiprueba\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04734279-31DD-45E8-AA3A-27952D3C968A}|Repositorio\\Repositorio.csproj|c:\\users\\user\\documents\\gabo\\prueba\\backendprueba\\repositorio\\migrations\\20260224173239_pruebaviamatica.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04734279-31DD-45E8-AA3A-27952D3C968A}|Repositorio\\Repositorio.csproj|solutionrelative:repositorio\\migrations\\20260224173239_pruebaviamatica.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94563719-E04C-4F9E-A9C7-4C3D918A73B8}|Modelos\\Modelos.csproj|c:\\users\\user\\documents\\gabo\\prueba\\backendprueba\\modelos\\modelos.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{94563719-E04C-4F9E-A9C7-4C3D918A73B8}|Modelos\\Modelos.csproj|solutionrelative:modelos\\modelos.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59369563-E7D3-47E0-9F49-49DB57EE4BEA}|APIPrueba\\APIPrueba.csproj|c:\\users\\user\\documents\\gabo\\prueba\\backendprueba\\apiprueba\\libman.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{59369563-E7D3-47E0-9F49-49DB57EE4BEA}|APIPrueba\\APIPrueba.csproj|solutionrelative:apiprueba\\libman.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94563719-E04C-4F9E-A9C7-4C3D918A73B8}|Modelos\\Modelos.csproj|c:\\users\\user\\documents\\gabo\\prueba\\backendprueba\\modelos\\modelos\\salacine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94563719-E04C-4F9E-A9C7-4C3D918A73B8}|Modelos\\Modelos.csproj|solutionrelative:modelos\\modelos\\salacine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 177,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SalaController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\APIPrueba\\Controllers\\SalaController.cs",
+              "RelativeDocumentMoniker": "APIPrueba\\Controllers\\SalaController.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\APIPrueba\\Controllers\\SalaController.cs",
+              "RelativeToolTip": "APIPrueba\\Controllers\\SalaController.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAAB4AAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T16:47:32.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Response.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\APIPrueba\\Controllers\\Response.cs",
+              "RelativeDocumentMoniker": "APIPrueba\\Controllers\\Response.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\APIPrueba\\Controllers\\Response.cs",
+              "RelativeToolTip": "APIPrueba\\Controllers\\Response.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T16:10:19.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PeliculaController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\APIPrueba\\Controllers\\PeliculaController.cs",
+              "RelativeDocumentMoniker": "APIPrueba\\Controllers\\PeliculaController.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\APIPrueba\\Controllers\\PeliculaController.cs",
+              "RelativeToolTip": "APIPrueba\\Controllers\\PeliculaController.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAAAoAAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T15:28:54.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PeliculaSalaService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\BLL\\PeliculaSalaService.cs",
+              "RelativeDocumentMoniker": "BLL\\PeliculaSalaService.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\BLL\\PeliculaSalaService.cs",
+              "RelativeToolTip": "BLL\\PeliculaSalaService.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAA8AAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T21:21:36.862Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SalaService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\BLL\\SalaService.cs",
+              "RelativeDocumentMoniker": "BLL\\SalaService.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\BLL\\SalaService.cs",
+              "RelativeToolTip": "BLL\\SalaService.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAcwB8AAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T20:00:06.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PeliculaSalaDTO.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\Modelos\\DTOS\\PeliculaSalaDTO.cs",
+              "RelativeDocumentMoniker": "Modelos\\DTOS\\PeliculaSalaDTO.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\Modelos\\DTOS\\PeliculaSalaDTO.cs",
+              "RelativeToolTip": "Modelos\\DTOS\\PeliculaSalaDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T18:48:01.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IPeliculaSalaService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\BLL\\Contrato\\IPeliculaSalaService.cs",
+              "RelativeDocumentMoniker": "BLL\\Contrato\\IPeliculaSalaService.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\BLL\\Contrato\\IPeliculaSalaService.cs",
+              "RelativeToolTip": "BLL\\Contrato\\IPeliculaSalaService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwA0AAAAwAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T18:44:00.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ISalaService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\BLL\\Contrato\\ISalaService.cs",
+              "RelativeDocumentMoniker": "BLL\\Contrato\\ISalaService.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\BLL\\Contrato\\ISalaService.cs",
+              "RelativeToolTip": "BLL\\Contrato\\ISalaService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAwAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T18:36:55.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IPeliculaService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\BLL\\Contrato\\IPeliculaService.cs",
+              "RelativeDocumentMoniker": "BLL\\Contrato\\IPeliculaService.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\BLL\\Contrato\\IPeliculaService.cs",
+              "RelativeToolTip": "BLL\\Contrato\\IPeliculaService.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAnwBAAAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T18:33:24.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AutoMapperProfile.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\BLL\\Mapper\\AutoMapperProfile.cs",
+              "RelativeDocumentMoniker": "BLL\\Mapper\\AutoMapperProfile.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\BLL\\Mapper\\AutoMapperProfile.cs",
+              "RelativeToolTip": "BLL\\Mapper\\AutoMapperProfile.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABoAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T18:10:06.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PeliculaService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\BLL\\PeliculaService.cs",
+              "RelativeDocumentMoniker": "BLL\\PeliculaService.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\BLL\\PeliculaService.cs",
+              "RelativeToolTip": "BLL\\PeliculaService.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T18:03:55.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "PruebaContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\Repositorio\\Migrations\\PruebaContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Repositorio\\Migrations\\PruebaContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\Repositorio\\Migrations\\PruebaContextModelSnapshot.cs",
+              "RelativeToolTip": "Repositorio\\Migrations\\PruebaContextModelSnapshot.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T17:35:07.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "20260224173239_PruebaViamatica.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\Repositorio\\Migrations\\20260224173239_PruebaViamatica.Designer.cs",
+              "RelativeDocumentMoniker": "Repositorio\\Migrations\\20260224173239_PruebaViamatica.Designer.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\Repositorio\\Migrations\\20260224173239_PruebaViamatica.Designer.cs",
+              "RelativeToolTip": "Repositorio\\Migrations\\20260224173239_PruebaViamatica.Designer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T17:33:26.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "20260224173239_PruebaViamatica.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\Repositorio\\Migrations\\20260224173239_PruebaViamatica.cs",
+              "RelativeDocumentMoniker": "Repositorio\\Migrations\\20260224173239_PruebaViamatica.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\Repositorio\\Migrations\\20260224173239_PruebaViamatica.cs",
+              "RelativeToolTip": "Repositorio\\Migrations\\20260224173239_PruebaViamatica.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAxwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T17:32:39.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\APIPrueba\\appsettings.json",
+              "RelativeDocumentMoniker": "APIPrueba\\appsettings.json",
+              "ToolTip": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\APIPrueba\\appsettings.json",
+              "RelativeToolTip": "APIPrueba\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-24T17:18:19.107Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\APIPrueba\\Program.cs",
+              "RelativeDocumentMoniker": "APIPrueba\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\APIPrueba\\Program.cs",
+              "RelativeToolTip": "APIPrueba\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABgAAAADAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T17:16:48.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "libman.json",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\APIPrueba\\libman.json",
+              "RelativeDocumentMoniker": "APIPrueba\\libman.json",
+              "ToolTip": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\APIPrueba\\libman.json",
+              "RelativeToolTip": "APIPrueba\\libman.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-24T17:05:29.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Servicios.csproj",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\BLL\\Servicios.csproj",
+              "RelativeDocumentMoniker": "BLL\\Servicios.csproj",
+              "ToolTip": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\BLL\\Servicios.csproj",
+              "RelativeToolTip": "BLL\\Servicios.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-24T16:30:02.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "APIPrueba.csproj",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\APIPrueba\\APIPrueba.csproj",
+              "RelativeDocumentMoniker": "APIPrueba\\APIPrueba.csproj",
+              "ToolTip": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\APIPrueba\\APIPrueba.csproj",
+              "RelativeToolTip": "APIPrueba\\APIPrueba.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAABUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-24T17:02:26.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Modelos.csproj",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\Modelos\\Modelos.csproj",
+              "RelativeDocumentMoniker": "Modelos\\Modelos.csproj",
+              "ToolTip": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\Modelos\\Modelos.csproj",
+              "RelativeToolTip": "Modelos\\Modelos.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-24T17:00:35.407Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Repositorio.csproj",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\Repositorio\\Repositorio.csproj",
+              "RelativeDocumentMoniker": "Repositorio\\Repositorio.csproj",
+              "ToolTip": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\Repositorio\\Repositorio.csproj",
+              "RelativeToolTip": "Repositorio\\Repositorio.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-24T17:00:27.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "PruebaContext.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\Repositorio\\DBContext\\PruebaContext.cs",
+              "RelativeDocumentMoniker": "Repositorio\\DBContext\\PruebaContext.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\Repositorio\\DBContext\\PruebaContext.cs",
+              "RelativeToolTip": "Repositorio\\DBContext\\PruebaContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T16:58:32.764Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IGenericRepository.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\Repositorio\\Contrato\\IGenericRepository.cs",
+              "RelativeDocumentMoniker": "Repositorio\\Contrato\\IGenericRepository.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\Repositorio\\Contrato\\IGenericRepository.cs",
+              "RelativeToolTip": "Repositorio\\Contrato\\IGenericRepository.cs",
+              "ViewState": "AQIAAAQAAAAAAAAAAAAAwA8AAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T16:51:02.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\Repositorio\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "Repositorio\\GenericRepository.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\Repositorio\\GenericRepository.cs",
+              "RelativeToolTip": "Repositorio\\GenericRepository.cs",
+              "ViewState": "AQIAAB0AAAAAAAAAAAAcwD4AAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T16:49:22.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "SalaCineDTO.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\Modelos\\DTOS\\SalaCineDTO.cs",
+              "RelativeDocumentMoniker": "Modelos\\DTOS\\SalaCineDTO.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\Modelos\\DTOS\\SalaCineDTO.cs",
+              "RelativeToolTip": "Modelos\\DTOS\\SalaCineDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T16:38:10.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PeliculaDTO.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\Modelos\\DTOS\\PeliculaDTO.cs",
+              "RelativeDocumentMoniker": "Modelos\\DTOS\\PeliculaDTO.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\Modelos\\DTOS\\PeliculaDTO.cs",
+              "RelativeToolTip": "Modelos\\DTOS\\PeliculaDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAwAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T16:37:06.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "PeliculaSala.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\Modelos\\Modelos\\PeliculaSala.cs",
+              "RelativeDocumentMoniker": "Modelos\\Modelos\\PeliculaSala.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\Modelos\\Modelos\\PeliculaSala.cs",
+              "RelativeToolTip": "Modelos\\Modelos\\PeliculaSala.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAsAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T16:18:01.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "SalaCine.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\Modelos\\Modelos\\SalaCine.cs",
+              "RelativeDocumentMoniker": "Modelos\\Modelos\\SalaCine.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\Modelos\\Modelos\\SalaCine.cs",
+              "RelativeToolTip": "Modelos\\Modelos\\SalaCine.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T16:17:30.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Pelicula.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\Modelos\\Modelos\\Pelicula.cs",
+              "RelativeDocumentMoniker": "Modelos\\Modelos\\Pelicula.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Gabo\\Prueba\\BackendPrueba\\Modelos\\Modelos\\Pelicula.cs",
+              "RelativeToolTip": "Modelos\\Modelos\\Pelicula.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T16:16:24.298Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

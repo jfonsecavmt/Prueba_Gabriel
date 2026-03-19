@@ -1,0 +1,39 @@
+
+<div class="container mt-5">
+  <h2>{{ id ? 'Editar' : 'Nueva' }} Película</h2>
+
+  <form (ngSubmit)="guardar()">
+
+    <div class="mb-3">
+      <label>Título</label>
+      <input type="text"
+             class="form-control"
+             [(ngModel)]="pelicula.titulo"
+             name="titulo"
+             required>
+    </div>
+
+    <div class="mb-3">
+      <label>Género</label>
+      <input type="text"
+             class="form-control"
+             [(ngModel)]="pelicula.genero"
+             name="genero"
+             required>
+    </div>
+
+    <div class="mb-3">
+      <label>Duración (min)</label>
+      <input type="number"
+             class="form-control"
+             [(ngModel)]="pelicula.duracion"
+             name="duracion"
+             required>
+    </div>
+
+    <button class="btn btn-success">
+      Guardar
+    </button>
+
+  </form>
+</div>

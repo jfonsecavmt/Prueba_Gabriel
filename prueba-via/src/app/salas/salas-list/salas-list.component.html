@@ -1,0 +1,48 @@
+<div class="container mt-5">
+
+  <h2>Salas de Cine</h2>
+
+  <button class="btn btn-primary mb-3" (click)="nueva()">
+    Nueva Sala
+  </button>
+
+  <table class="table table-bordered">
+
+    <thead>
+      <tr>
+        <th>Nombre</th>
+        <th>Capacidad</th>
+        <th>Disponible</th>
+        <th>Acciones</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let sala of salas">
+
+        <td>{{ sala.nombre }}</td>
+        <td>{{ sala.capacidad }}</td>
+
+        <td>
+          <span *ngIf="sala.disponible" class="badge bg-success">
+            Disponible
+          </span>
+
+          <span *ngIf="!sala.disponible" class="badge bg-danger">
+            Ocupada
+          </span>
+        </td>
+
+        <td>
+          <button class="btn btn-warning btn-sm"
+                  (click)="editar(sala.id)">
+            Editar
+          </button>
+        </td>
+
+      </tr>
+    </tbody>
+
+  </table>
+
+</div>

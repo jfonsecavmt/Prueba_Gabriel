@@ -1,0 +1,15 @@
+#contenedor{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: space-between;
+    flex-direction: column;
+    margin-top: 15%;
+}
+
+#contenedor .card{
+    width: 100%;
+    max-width: 400px;
+    color: aqua;
+}
+
